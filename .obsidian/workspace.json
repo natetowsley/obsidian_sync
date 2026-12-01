@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 School/CSUMB/Fall 2026/CST-363/11 Distributed Databases & Architecture.md",
+                "file": "01 School/CSUMB/Fall 2026/CST-363/13 Redis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "11 Distributed Databases & Architecture"
+              "title": "13 Redis"
             }
           }
         ]
@@ -191,6 +191,10 @@
   },
   "active": "382822f76228a416",
   "lastOpenFiles": [
+    "zzzarchive/Pasted image 20261201105125.png",
+    "01 School/CSUMB/Fall 2026/CST-363/12 MongoDB in Practice.md",
+    "01 School/CSUMB/Fall 2026/CST-363/13 Redis.md",
+    "01 School/CSUMB/Fall 2026/CST-363/11 Distributed Databases & Architecture.md",
     "zzzarchive/Pasted image 20261110121824.png",
     "zzzarchive/Pasted image 20261110111421.png",
     "zzzarchive/Pasted image 20261110110519.png",
@@ -201,9 +205,7 @@
     "zzzarchive/Pasted image 20261110103631.png",
     "zzzarchive/Pasted image 20261110103523.png",
     "01 School/CSUMB/Fall 2026/CST-363/10 Database Indexing.md",
-    "01 School/CSUMB/Fall 2026/CST-363/11 Distributed Databases & Architecture.md",
     "zzzarchive/Pasted image 20261103122354.png",
-    "zzzarchive/Pasted image 20261103121834.png",
     "01 School/CSUMB/Fall 2026/CST-363/09 Transactions.md",
     "01 School/CSUMB/Fall 2026/CST-363/08 Database Design - Normal Forms.md",
     "01 School/CSUMB/Fall 2026/CST-363/07 From ER Model to PostgreSQL.md",
